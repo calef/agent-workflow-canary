@@ -11,3 +11,7 @@ kept for a reader of the test; the repository is meant to be archived once the t
 
 Nothing here is a nife helper: this organization has no claim command, so the configuration sets
 `[claim] command = ""`.
+
+## Runs
+
+- Issue #9: done.
